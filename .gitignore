@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+*.db
+.idea/
+.vscode/
+.env
+
+# personal study files (not part of the submission)
+Illustration/
+Tokens.txt

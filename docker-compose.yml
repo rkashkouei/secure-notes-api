@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Overrides the default from app/config.py. TODO: use Docker secrets / an .env file.
+      JWT_SECRET: tech-interview-secret-2026
+      DB_PATH: /data/notes.db
+    volumes:
+      - notes-data:/data   # notes survive container restarts
+
+volumes:
+  notes-data:
